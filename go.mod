@@ -2,4 +2,4 @@ module github.com/immannino/honk
 
 go 1.26.0
 
-require github.com/urfave/cli/v3 v3.15.2
+require github.com/urfave/cli/v3 v3.16.2
